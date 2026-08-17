@@ -2,11 +2,11 @@
   "milestone": "day-01",
   "team": "韩志豪",
   "members": [
-    "韩志豪",
-    "冯晟源",
-    "欧阳子贤"
-  ],
-  "repository_url": "填写 GitHub 仓库 URL",
+  "韩志豪",
+  "冯晟源",
+  "欧阳子贤"
+],
+  "repository_url": "https://github.com/wcwfhzh/ai-camp-2026-d1-hanzhihao202410832",
   "run_command": "python train.py",
   "test_command": "python -m unittest discover -s tests -v",
   "report": "report.md",
